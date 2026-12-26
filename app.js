@@ -7,11 +7,11 @@
    * Замените "PLACEHOLDER" на ваш реальный Zone ID из кабинета Monetag.
    */
   const Config = {
-    MONETAG_ZONE_ID: "PLACEHOLDER",
+    MONETAG_ZONE_ID: "12577192",
     MONETAG_SLOTS: {
-      topBannerZoneId: "PLACEHOLDER",
-      inFeedZoneId: "PLACEHOLDER",
-      stickyBottomZoneId: "PLACEHOLDER"
+      topBannerZoneId: "12577192",
+      inFeedZoneId: "12577192",
+      stickyBottomZoneId: "12577193"
     },
     CURRENCY_API_URL: "https://open.er-api.com/v6/latest/USD",
     CURRENCY_CACHE_TTL_MS: 6 * 60 * 60 * 1000, // 6 часов
